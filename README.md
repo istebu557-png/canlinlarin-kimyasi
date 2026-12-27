@@ -5,6 +5,7 @@ güncel MEB müfredatına uygun şekilde detaylı anlatan statik eğitim sitesi.
 
 ## İçerik
 - 💧 İnorganik Maddeler (su, asit-baz-tuz, mineraller, hidroliz/kondanzasyon)
+- 🧪 Organik Maddeler (karbonun rolü, monomer-polimer, karbonhidratlar ve testleri)
 - 🧈 Yağlar (yapı, çeşitler, sindirim)
 - 🧱 Proteinler (görevler, yapı basamakları, denatürasyon)
 - 🔬 Amino Asitler (yapı, peptit bağı, esansiyel olanlar)
